@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-200 -200 400 400" fill="none" stroke="#b37620" stroke-linejoin="round">
+ <defs>
+  <g id="petal">
+   <path d="M-17-142Q-21-157 0-184Q21-157 17-142M-12-144Q-15-155 0-175Q15-155 12-144M-9-144Q-8-151 0-161Q8-151 9-144"/>
+   <path d="M0-150V-160m-4 16q4-12 8 0M-8-165Q-3-165 0-169Q3-165 8-165"/>
+   <circle cy="-187" r="1.6" fill="#bd7c25"/>
+   <path d="M0-190 2-193 0-198-2-193Z" fill="#bd7c25"/>
+   <g transform="rotate(7.5)">
+    <path d="M-12-170 Q-4-158 0-151Q4-158 12-170L0-178Z"/>
+    <path d="M0-173 4-169 0-164-4-169Z" fill="#c2832b"/>
+    <circle cy="-181" r="1.8"/>
+   </g>
+  </g>
+  <g id="three"><use href="#petal"/><use href="#petal" transform="rotate(15)"/><use href="#petal" transform="rotate(30)"/></g>
+  <g id="six"><use href="#three"/><use href="#three" transform="rotate(45)"/></g>
+  <g id="half"><use href="#six"/><use href="#six" transform="rotate(90)"/></g>
+ </defs>
+ <circle r="145" fill="#fff5d8" fill-opacity=".65" stroke-width="1.7"/>
+ <circle r="140" stroke-dasharray="1.1 3.3" stroke-width="3"/>
+ <circle r="136" stroke-width="1.3"/>
+ <circle r="130" stroke-width=".75"/>
+ <use href="#half"/><use href="#half" transform="rotate(180)"/>
+ <circle r="187" stroke-width=".7"/>
+</svg>

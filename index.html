@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#501622">
+<title>Soyombo · Learn the script</title>
+<meta name="description" content="Explore Soyombo letters through illustrated quizzes, typing and tracing. Switch between English and Mongolian, look up syllables and compose Unicode text.">
+<link rel="icon" type="image/svg+xml" href="art/mark.svg">
+<link rel="preload" href="fonts/NotoSansSoyombo-Regular.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script defer src="script.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<header><div class="bar">
+  <a class="brand" href="#practice"><span class="so" aria-hidden="true">𑪞</span>Soyombo</a>
+  <nav id="nav"></nav>
+  <div id="tools"></div>
+</div></header>
+<main id="app"><noscript>Please enable JavaScript. JavaScript-ийг идэвхжүүлнэ үү.</noscript></main>
+<footer><button data-do="about" id="about"></button></footer>
+<dialog id="dialog" aria-labelledby="dialog-title"></dialog>
+<div id="toast" role="status"></div>
+</body>
+</html>
